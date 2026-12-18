@@ -48,4 +48,4 @@ python3 -m unittest discover -s tests -v
 
 ## 许可证
 
-原 README 标注为 MIT License。当前仓库未包含独立的 `LICENSE` 文件。
+本项目采用 [MIT License](LICENSE) 开源。
